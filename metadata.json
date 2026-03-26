@@ -1,0 +1,5 @@
+{
+  "name": "ClipGenie AI",
+  "description": "Transform long-form content into cinematic short-form videos using AI analysis and generation.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
